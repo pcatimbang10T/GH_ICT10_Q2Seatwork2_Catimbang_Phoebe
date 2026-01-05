@@ -31,15 +31,10 @@ def calculate_grade(event):
         <b>General Weighted Average:</b> {gwa:.2f}<br>
     """
 
-    if gwa >= 90:
-        msg = "Excellent work!"
-    elif gwa >= 85:
-        msg = "Very Good!"
-    elif gwa >= 80:
-        msg = "Satisfactory."
-    elif gwa >= 75:
-        msg = "Needs improvement."
+    # pass or fail
+    if gwa > 75:
+        msg = "Congratulations! You passed!"
     else:
-        msg = "Failing grade."
+        msg = "Unfortunately, you failed."
 
     output.innerHTML += f"<p>{msg}</p>"
